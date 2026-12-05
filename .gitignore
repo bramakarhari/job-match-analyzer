@@ -1,0 +1,16 @@
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Databases
+*.db
+
+# VS Code
+.vscode/
