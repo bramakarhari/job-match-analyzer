@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API = "http://127.0.0.1:8000"
+API = "https://job-match-analyzer-api.onrender.com"
 
 st.set_page_config(page_title="AI Job Match Analyzer", page_icon="📄", layout="wide")
 
